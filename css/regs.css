@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("../images/regs.jpg");
+  background-size: cover;
+  background-position: center;
+  font-family: 'Times New Roman', serif;
+}
+
+.main {
+  width: 400px;
+  margin: 100px auto;
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btnn {
+  width: 100%;
+  height: 50px;
+  background: linear-gradient(135deg, #ff7200, #ff9500);
+  border: none;
+  margin-top: 30px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.4s ease;
+}
+
+.btnn:hover {
+  background: linear-gradient(135deg, #ff9500, #ff7200);
+}
+
+.btnn a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  line-height: 50px;
+  text-align: center;
+}
+
+h2 {
+  text-align: center;
+  padding: 20px;
+  font-family: 'Times New Roman', serif;
+  color: #333;
+}
+
+.register {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  text-align: center;
+}
+
+form#register {
+  margin: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  border-radius: 10px;
+  transition: background 0.4s ease;
+}
+
+ 
+
+label {
+  font-family: 'Times New Roman', serif;
+  font-size: 18px;
+  font-style: italic;
+  color: #ff7200;
+  text-align: left;
+  display: block;
+  margin-top: 10px;
+}
+
+input#name {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: 0;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.5);
+  box-shadow: inset 1px 1px 5px rgba(0, 0, 0, 0.1);
+  margin-top: 10px;
+  color: #fff;
+}
+
+input#name:focus {
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+#back {
+  width: 100px;
+  height: 40px;
+  background: linear-gradient(135deg, #ff7200, #ff9500);
+  border: none;
+  margin-top: 10px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+#back:hover {
+  background: #fff;
+  color: #ff7200;
+}
+
+#back a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: bold;
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  line-height: 40px;
+  text-align: center;
+}
+
+#fam {
+  color: #ff110042;
+  font-family: 'Times New Roman', serif;
+  font-size: 50px;
+  padding-left: 20px;
+  margin-top: -10px;
+  text-align: center;
+  letter-spacing: 2px;
+  display: inline-block;
+}
+
+.reg {
+  width: 100%;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  background: rgba(255, 255, 255, 0.5);
+  color: #fff;
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.container {
+  background-color: #f1f1f1;
+  padding: 20px;
+}
+
+#message {
+  display: none;
+  background: #f1f1f1;
+  color: #000;
+  position: relative;
+  padding: 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#message p {
+  padding: 10px 35px;
+  font-size: 18px;
+}
+
+.valid {
+  color: green;
+}
+
+.valid:before {
+  position: relative;
+  left: -35px;
+  content: "✔";
+}
+
+.invalid {
+  color: red;
+}
+
+.invalid:before {
+  position: relative;
+  left: -35px;
+  content: "✖";
+}
